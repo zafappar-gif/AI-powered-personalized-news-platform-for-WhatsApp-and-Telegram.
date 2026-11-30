@@ -34,10 +34,14 @@ with sync_playwright() as api:
         def fits():
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
         fits()
+        assert page.locator('.poster').evaluate('el=>el.complete && el.naturalWidth>0')
+        assert page.locator('.thumb').evaluate('el=>el.complete && el.naturalWidth>0')
         page.screenshot(path=out/f'portada-{width}.jpg', quality=83)
         page.keyboard.press('Tab')
         expect(page.locator('.skip')).to_be_focused()
         page.locator('#customize').click()
+        if width==768:
+            page.screenshot(path=out/'preferencias-768.jpg',quality=83)
         for box in page.locator('[name=topic]').all():
             box.uncheck()
         page.get_by_text('Aplicar',exact=True).click()
@@ -70,6 +74,8 @@ with sync_playwright() as api:
             control.click()
             expect(control).to_have_attribute('aria-pressed','true')
         fits()
+        if width==1440:
+            page.screenshot(path=out/'estudio-1440.jpg',quality=83)
         page.get_by_text('Volver a UVIA News').click()
         expect(page.locator('#claim')).to_be_visible()
         assert not errors,errors
