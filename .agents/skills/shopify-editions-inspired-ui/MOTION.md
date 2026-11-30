@@ -1,0 +1,2 @@
+# Motion
+Motion is optional enhancement, never a prerequisite. Use CSS opacity/transform for entrance and feedback, 150–250ms controls and 300–500ms editorial reveals. Animate once on entry with IntersectionObserver; default content visible without JS. Avoid fixed scroll timelines, parallax on mobile and layout-shifting transitions. Use GSAP/Rive only for justified complex scenes and existing compatible stack; lazy-load, stop off-screen, dispose listeners. Honor prefers-reduced-motion; provide pause for persistent decorative animation. Never delay checkout or navigation.

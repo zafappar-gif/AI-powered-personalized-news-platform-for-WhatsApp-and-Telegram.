@@ -1,0 +1,11 @@
+# Acceptance checklist
+- [ ] Existing routes, authentication, purchases and data remain intact.
+- [ ] 320/390/768/1440px without unintended horizontal overflow.
+- [ ] Keyboard navigation, visible focus, accessible names and logical headings.
+- [ ] WCAG AA contrast: 4.5:1 normal text, 3:1 large text and relevant controls.
+- [ ] Touch controls aim for 44px; reduced-motion works.
+- [ ] Real content, loading, empty, error and success states verified.
+- [ ] No inaccessible overlays or invisible calls to action.
+- [ ] Compare screenshots before/after; verify actual reference rather than claiming exact match.
+- [ ] Aim for LCP <=2.5s, INP <=200ms, CLS <=0.1 at 75th percentile; distinguish lab from field data.
+- [ ] Run build, lint and tests; report actual results and blockers.
