@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f5ef"><title>UVIA News · Tu edición</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><a class="skip" href="#edicion">Saltar a las lecturas</a>
+<header class="bar"><a class="brand" href="./index.html" aria-label="UVIA News, inicio"><b>uvia</b><small>NEWS</small></a><nav aria-label="Principal"><a href="#edicion">Edición</a><a href="#guardadas">Guardadas</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="claim"><div class="heroCopy"><span class="kicker"><i></i> Ciencia y cultura</span><h1 id="claim">El mundo,<br><em>a tu manera.</em></h1><p>Elegí tus temas y armá una edición con historias de ciencia y cultura para leer a tu ritmo.</p><button class="primary" id="customize">Elegir mis temas</button></div>
+<figure class="plate"><div class="art"><img class="poster" src="poster.webp" width="920" height="680" alt="La Manchita, esculpida en tinta negra con ojos blancos y un mechón curvo."></div><figcaption><span>La Manchita</span><a href="manchita/">Ver en 3D</a></figcaption></figure></section>
+<section id="edicion" class="edition" tabindex="-1"><div class="sectionhead"><div><span class="kicker">Actualidad y archivo</span><h2 id="heading">Tu edición</h2></div><button class="textbutton" id="edit">Mis temas</button></div>
+<label class="search">Buscar lecturas <input id="query" type="search" placeholder="Título, tema o fuente"></label><p id="count" class="meta" role="status"></p><div id="results"></div></section>
+<noscript>Activá JavaScript para personalizar la edición y consultar el archivo.</noscript></main>
+<footer><a class="brand" href="./index.html"><b>uvia</b><small>NEWS</small></a><span>Archivo editorial</span></footer>
+<dialog id="prefs" aria-labelledby="pref-title"><form method="dialog"><h2 id="pref-title">Tus temas</h2><p>Elegí qué querés leer. La selección se guarda en este navegador.</p><fieldset><legend>Temas de tu edición</legend><label><input type="checkbox" name="topic" value="Ciencia"> Ciencia</label><label><input type="checkbox" name="topic" value="Cultura"> Cultura</label></fieldset><p class="error" role="alert"></p><div class="actions"><button value="cancel" formnovalidate>Cancelar</button><button class="primary" value="save">Aplicar</button></div></form></dialog>
+<dialog id="reader" aria-labelledby="headline"><button id="close">Cerrar</button><article></article></dialog><p role="status" id="notice"></p>
+</body></html>

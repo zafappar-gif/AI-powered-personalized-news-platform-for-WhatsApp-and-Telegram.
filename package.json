@@ -1,0 +1,17 @@
+{
+  "name": "uvia-news",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.js",
+    "lint": "eslint web/*.js manchita/scene.js scripts/*.mjs tests/*.js"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "eslint": "9.39.1"
+  }
+}
